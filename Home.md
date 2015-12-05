@@ -1,1 +1,1 @@
-Welcome to the MeAd wiki!
+[Download the word document](https://github.com/RaduGabriel/MeAd/blob/master/web-2.docx)
