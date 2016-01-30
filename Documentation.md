@@ -38,4 +38,4 @@ quer= @"SELECT * WHERE {
 We used the filter regex and  regulat expression so we can take all the results that have the codes between a range.
 
 ## Raml
-We used the RAML file to create specific controllers with get and post methods to implement the rest api.
+We used the RAML file to create specific controllers with get and post methods to implement the rest api. Like that we can use get and post methods to make communcation between client and the database.
