@@ -1,18 +1,18 @@
-APIs Used
-GeoNames Api
+#APIs Used
+##GeoNames Api
 We used GeoNames Api to extract data about all the countries , like population,  density , aria surface and country code.  
 CoDQL Api
 CodQL(Cause of Death Query online) was used to extract statistics about cause of deaths in different countries around the world.  Every cause of death was recorded in the database with following information: country, deaths, year and the ICD-10 code (International Statistical Classification of Diseases and Related Health Problems
 ) for diseases. We used a python script to extract data and insert them in database. 
-wikidata.org API
-wikidata.org was used to extract all diseases names from Disease Ontology ID
-, the wikipedia link used for dbpedia interogation , using sparql queries. 
+##wikidata.org API
+wikidata.org was used to extract all diseases names from Disease Ontology ID, the wikipedia link used for dbpedia interogation , using sparql queries. 
 wikidoc.org API was used to extract symptoms for a specific disease.
-DBpedia.org was used to extract following:
-- name and description of a specific disease using the IDC-10 code
-- the specialty of a disease
-- the image of a disease :)
-The World Factbook documents from https://www.cia.gov/library/publications/the-world-factbook/ to extract all the climates of the countries, the procent of obesity and death rate from pdf files. 
+##DBpedia.org was used to extract following:
+### name and description of a specific disease using the IDC-10 code
+### the specialty of a disease
+### the image of a disease :)
+##The World Factbook:
+ Documents from https://www.cia.gov/library/publications/the-world-factbook/ to extract all the climates of the countries, the procent of obesity and death rate from pdf files. 
 
 On the main page you can search a disease by the name and you can see 3 tops:
 - most searched diseases ( when someone searches a disease an entry will be saved in the database )
