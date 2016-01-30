@@ -1,4 +1,4 @@
-#url to project:
+
 http://mead.bevo.ro/
 
 #APIs Used
@@ -35,4 +35,7 @@ quer= @"SELECT * WHERE {
                            "filter(langMatches(lang(?description), 'EN'))" +
                            "} limit 1";
 
-We used the filter regex so we can take all the results that have that codes between a range.
+We used the filter regex and  regulat expression so we can take all the results that have the codes between a range.
+
+## Raml
+We used the RAML file to create specific controllers with get and post methods to implement the rest api.
