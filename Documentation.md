@@ -32,4 +32,4 @@ quer= @"SELECT * WHERE {
                            "filter(langMatches(lang(?description), 'EN'))" +
                            "} limit 1";
 
-We used the filter regex so we can take all the results that have that codeac
+We used the filter regex so we can take all the results that have that codes between a range.
