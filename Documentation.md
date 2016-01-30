@@ -8,9 +8,9 @@ CodQL(Cause of Death Query online) was used to extract statistics about cause of
 wikidata.org was used to extract all diseases names from Disease Ontology ID, the wikipedia link used for dbpedia interogation , using sparql queries. 
 wikidoc.org API was used to extract symptoms for a specific disease.
 ##DBpedia.org was used to extract following:
-### name and description of a specific disease using the IDC-10 code
-### the specialty of a disease
-### the image of a disease :)
+name and description of a specific disease using the IDC-10 code
+the specialty of a disease
+the image of a disease :)
 ##The World Factbook:
  Documents from https://www.cia.gov/library/publications/the-world-factbook/ to extract all the climates of the countries, the procent of obesity and death rate from pdf files. 
 
